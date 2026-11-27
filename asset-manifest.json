@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9cb9a00d.css",
+    "main.js": "/static/js/main.c52c81e8.js",
+    "static/media/background.png": "/static/media/background.798d4e2745cee703deff.png",
+    "static/media/momentum3.svg": "/static/media/momentum3.b3e9f8887807de1f95caed20edc43567.svg",
+    "static/media/momentum.svg": "/static/media/momentum.d654469db4aaf5edca5456c864932e7a.svg",
+    "static/media/secrets.svg": "/static/media/secrets.4c0762e0bc39db072de8f83f43668b23.svg",
+    "static/media/autocore.svg": "/static/media/autocore.69f633937a3204a35872c3b55c66ac4e.svg",
+    "static/media/autocore_game.png": "/static/media/autocore_game.71e0cddef1c65f6c1302.png",
+    "static/media/autocore_menu.png": "/static/media/autocore_menu.c7883b75c945f8d50351.png",
+    "static/media/autocore_char.png": "/static/media/autocore_char.321e0120a42c9b1c374a.png",
+    "static/media/secrets_menu.png": "/static/media/secrets_menu.e61e3ce7c03385c2774b.png",
+    "static/media/logo-hero.webp": "/static/media/logo-hero.b516ee18ccd7492f15f3.webp",
+    "static/media/bluebounce.svg": "/static/media/bluebounce.6adbdc38e2d8079fd12b354d046d5b87.svg",
+    "static/media/momentum_code4.svg": "/static/media/momentum_code4.c5174457060f58bf730e21bca9b0721c.svg",
+    "static/media/momentum_code2.svg": "/static/media/momentum_code2.e5f2991b77152a3c8c439dc6e2ac3e3c.svg",
+    "static/media/logo-header.webp": "/static/media/logo-header.6a42325126ae5fea8a05.webp",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.9cb9a00d.css",
+    "static/js/main.c52c81e8.js"
+  ]
+}
