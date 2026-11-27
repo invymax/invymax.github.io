@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.9cb9a00d.css",
-    "main.js": "/static/js/main.c52c81e8.js",
+    "main.css": "/static/css/main.20b6c5a7.css",
+    "main.js": "/static/js/main.fd3b9bc7.js",
     "static/media/background.png": "/static/media/background.798d4e2745cee703deff.png",
     "static/media/momentum3.svg": "/static/media/momentum3.b3e9f8887807de1f95caed20edc43567.svg",
     "static/media/momentum.svg": "/static/media/momentum.d654469db4aaf5edca5456c864932e7a.svg",
@@ -19,7 +19,7 @@
     "index.html": "/index.html"
   },
   "entrypoints": [
-    "static/css/main.9cb9a00d.css",
-    "static/js/main.c52c81e8.js"
+    "static/css/main.20b6c5a7.css",
+    "static/js/main.fd3b9bc7.js"
   ]
 }
